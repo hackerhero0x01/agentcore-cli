@@ -356,6 +356,8 @@ exports[`Assets Directory Snapshots > File listing > should match the expected f
   "cdk/package.json",
   "cdk/test/cdk.test.ts",
   "cdk/tsconfig.json",
+  "container/python/Dockerfile",
+  "container/python/dockerignore.template",
   "mcp/python-lambda/README.md",
   "mcp/python-lambda/handler.py",
   "mcp/python-lambda/pyproject.toml",
